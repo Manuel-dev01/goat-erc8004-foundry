@@ -1,0 +1,11 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+solc = "0.8.24"
+evm_version = "cancun"
+
+# GOAT is a Type-1 zkEVM — standard Foundry, no custom config required.
+[rpc_endpoints]
+goat_testnet3 = "https://rpc.testnet3.goat.network"
+goat_mainnet  = "https://rpc.goat.network"
